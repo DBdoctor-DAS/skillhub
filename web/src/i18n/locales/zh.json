@@ -185,6 +185,7 @@
     "noStarredResultsFor": "已收藏技能中没有与 \"{{q}}\" 相关的结果",
     "noStarredSkills": "你还没有收藏任何技能",
     "enterKeyword": "请输入搜索关键词",
+    "noSkills": "暂无技能",
     "results": "找到 {{count}} 个技能",
     "resultCount": "找到 <1>{{count}}</1> 个结果",
     "loadingMore": "正在更新搜索结果..."
